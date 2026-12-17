@@ -1,16 +1,12 @@
-## Hi there 👋
 
-<!--
-**IsmeetXD/IsmeetXD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://media.giphy.com/media/l4FGvN3n3IQi4xZNS/giphy.gif" width="240" alt="Animation 1" />
+  <img src="https://media.giphy.com/media/hrpCfcYelt66fSZdtm/giphy.gif" width="240" alt="Animation 2" />
+  <img src="https://media.giphy.com/media/2vogqNpFQywWC0z0j5/giphy.gif" width="240" alt="Animation 3" />
+</p>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://media.giphy.com/media/3o7qDON1FYhi5eoqgU/giphy.gif" width="240" alt="Animation 4" />
+  <img src="https://media.giphy.com/media/l46CsTPetihC1rX9K/giphy.gif" width="240" alt="Animation 5" />
+  <img src="https://media.giphy.com/media/3osxYamKD88c6pXdfO/giphy.gif" width="240" alt="Animation 6" />
+</p>
